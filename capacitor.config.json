@@ -1,0 +1,6 @@
+{
+  "appId": "com.santacruz.citydriver",
+  "appName": "Santa Cruz City Driver",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
